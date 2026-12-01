@@ -300,7 +300,7 @@ h2 {
 .funding .meta { overflow-wrap: anywhere; }
 
 /* ---------- Media ---------- */
-.media-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.5rem; }
+.media-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.5rem; }
 .media-card { border: 1px solid var(--color-border); border-top: 3px solid var(--color-accent); padding: 1.5rem; min-width: 0; }
 .media-type { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-institution); margin-bottom: 0.5rem; }
 .media-title { font-family: var(--font-display); font-weight: 400; font-size: 1.45rem; margin-bottom: 0.5rem; }

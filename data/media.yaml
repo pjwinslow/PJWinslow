@@ -1,5 +1,12 @@
 # News stories, videos, and interviews, newest first.
 # type: Article | Video | Talk | Podcast | Interview
+- title: "Bite-sized science"
+  outlet: "College of Biological Sciences, University of Minnesota"
+  date: "November 2026"
+  type: "Article"
+  url: "https://cbs.umn.edu/blog-posts/three-minute-thesis-2026"
+  description: "Coverage of the 2026 College of Biological Sciences Three-Minute Thesis competition, where I took first place."
+
 - title: "Science fiction to science fact"
   outlet: "College of Biological Sciences, University of Minnesota"
   date: "September 2024"

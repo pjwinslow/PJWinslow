@@ -8,6 +8,6 @@
 - [Projects](https://pjwinslow.github.io/PJWinslow/#projects): BuildAFold (https://pjwinslow.github.io/BuildAFold/), a browser tool for sketching protein backbones and exporting RFdiffusion inputs
 - [Presentations](https://pjwinslow.github.io/PJWinslow/#presentations): talks and posters
 - Funding: NASA FINESST, NNH23ZDA001N-FINESST 23-PLANET23-0058
-- [In the media](https://pjwinslow.github.io/PJWinslow/#media): "Science fiction to science fact" (College of Biological Sciences, September 2024), a recorded AbGradCon 2024 talk (NASA Astrobiology livestream), and a 2023 Three-Minute Thesis talk that won the College of Biological Sciences round (University of Minnesota Graduate School, YouTube)
+- [In the media](https://pjwinslow.github.io/PJWinslow/#media): "Bite-sized science" (College of Biological Sciences, November 2026, on winning the 2026 CBS Three-Minute Thesis), "Science fiction to science fact" (College of Biological Sciences, September 2024), a recorded AbGradCon 2024 talk (NASA Astrobiology livestream), and a 2023 Three-Minute Thesis talk that won the College of Biological Sciences round (University of Minnesota Graduate School, YouTube)
 - [CV (PDF)](https://pjwinslow.github.io/PJWinslow/files/cv.pdf)
 - Contact: PjWinslowBio@gmail.com
